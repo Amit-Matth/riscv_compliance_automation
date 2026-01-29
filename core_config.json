@@ -1,0 +1,17 @@
+{
+    "core": {
+        "name": "Generic RISC-V Core",
+        "isa": "rv32imc",
+        "configuration": {
+            "xlen": 32,
+            "extensions": [
+                "C",
+                "I",
+                "M"
+            ],
+            "modes": [
+                "machine"
+            ]
+        }
+    }
+}
